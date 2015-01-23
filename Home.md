@@ -108,6 +108,8 @@ Note: when wearing the goggles you will not see the laser at all, unless the las
 
 ## Further Reading
 * Working with lasers tutorials by Seb Lee-Delisle, [Part 1](http://seb.ly/2013/08/pixelpyros-development-working-with-lasers-part-1/), [Part 2](http://seb.ly/2013/08/pixelpyros-development-working-with-lasers-part-2/)
+* (laserfx.com)[http://laserfx.com/]
+* (ILDA homepage - www.laserist.org)[http://www.laserist.org/]
 
 ## Acknowledgements
 Thanks to Golan Levin for recommending the Etherdream DAC and pointing me in the right direction to begin with.
