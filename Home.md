@@ -106,6 +106,9 @@ Lasers are dangerous, I said this at the top. While working you can use laser sa
 Single frequency (E.g. green) goggles are not too expensive (£100-£150). Multiple frequency goggles (e.g. RGB) are a lot more expensive and hard to find. So one thing I do when working with RGB lasers is disable the RB and only work in green, wearing green blocking goggles.
 Note: when wearing the goggles you will not see the laser at all, unless the laser is more powerful than what the goggles can block. 
 
+## Further Reading
+* Working with lasers tutorials by Seb Lee-Delisle, [Part 1](http://seb.ly/2013/08/pixelpyros-development-working-with-lasers-part-1/), [Part 2](http://seb.ly/2013/08/pixelpyros-development-working-with-lasers-part-2/)
+
 ## Acknowledgements
 Thanks to Golan Levin for recommending the Etherdream DAC and pointing me in the right direction to begin with.
 and Daito Manabe and Yusuke Tomoto for sharing their code to connect to the Etherdream.
